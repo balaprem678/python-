@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introduction to Python</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono&family=Noto+Sans+Tamil:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --soft: #f3f6fa;
+    --ink: #14233b;
+    --muted: #4d5b72;
+    --blue: #25578c;
+    --yellow: #f2c230;
+    --line: #d8e0ea;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--ink); font: 1.075rem/1.65 "Source Sans 3", "Noto Sans Tamil", system-ui, sans-serif; }
+  h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.2; }
+  .wrap { width: min(1040px, 100% - 2.5rem); margin-inline: auto; }
+
+  nav { border-top: 5px solid var(--blue); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding: 1rem 0; }
+  nav a { color: var(--muted); text-decoration: none; margin-right: 1.25rem; }
+  nav a:hover { color: var(--blue); text-decoration: underline; }
+  a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+
+  header .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; padding: 5rem 0; }
+  h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); margin-bottom: 1rem; }
+  header p { color: var(--muted); max-width: 34rem; }
+  .btn { display: inline-block; margin-top: 1.75rem; padding: .75rem 1.4rem; background: var(--blue); color: #fff; font-weight: 600; text-decoration: none; border-radius: 4px; }
+
+  pre { background: var(--soft); border: 1px solid var(--line); border-left: 4px solid var(--yellow); padding: 1.5rem; overflow-x: auto; font: .9rem/1.8 "JetBrains Mono", monospace; }
+  .k { color: #8a2f7a; } .s { color: #1f6f43; } .c { color: #6b778c; }
+
+  section { padding: 3.5rem 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 2rem; margin-bottom: 1.25rem; }
+  section > .wrap > p { max-width: 44rem; }
+
+  .features { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; list-style: none; }
+  .features li { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+  .features h3 { font-size: 1.2rem; color: var(--blue); }
+
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: .8rem 1rem; border-bottom: 1px solid var(--line); }
+  th { background: var(--soft); }
+
+  footer { background: var(--soft); padding: 2rem 0; color: var(--muted); }
+
+  @media (max-width: 720px) {
+    header .wrap, .features { grid-template-columns: 1fr; }
+    header .wrap { padding: 3rem 0; gap: 2rem; }
+    header .wrap > * { min-width: 0; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <strong>Python Guide</strong>
+    <div><a href="#about">About</a><a href="#uses">Uses</a><a href="#program">Program</a><a href="#features">Features</a></div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div>
+      <h1>Introduction to Python</h1>
+      <p>Python is a high-level, general-purpose programming language known for clean, readable syntax. It is a popular first language and is also used in large production systems.</p>
+      <a class="btn" href="#about">Start learning</a>
+    </div>
+<pre><code><span class="c"># hello.py</span>
+<span class="k">def</span> greet(name):
+    <span class="k">return</span> <span class="s">f"Hello, {name}!"</span>
+
+print(greet(<span class="s">"World"</span>))
+
+<span class="c"># Output: Hello, World!</span></code></pre>
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <div class="wrap">
+      <h2>What is Python?</h2>
+      <h3>Definition</h3>
+      <p>Python is a high-level, interpreted, general-purpose programming language used to develop websites, software applications, automation, Artificial Intelligence (AI), and Machine Learning (ML).</p>
+      <h3 style="margin-top:1.5rem">Easy Tamil Explanation</h3>
+      <p lang="ta">Python என்பது ஒரு Programming Language. இதைப் பயன்படுத்தி நாம் Computer-க்கு instructions கொடுத்து, பல வகையான applications மற்றும் software உருவாக்கலாம்.</p>
+    </div>
+  </section>
+
+  <section id="uses">
+    <div class="wrap">
+      <h2>Example – Python என்னென்ன செய்யும்?</h2>
+      <table>
+        <tr><th>Field</th><th>விளக்கம்</th></tr>
+        <tr><td>Web Development</td><td>Websites உருவாக்கலாம்.</td></tr>
+        <tr><td>Software Development</td><td>Software உருவாக்கலாம்.</td></tr>
+        <tr><td>Automation</td><td>Repeated tasks automate செய்யலாம்.</td></tr>
+        <tr><td>Artificial Intelligence</td><td>AI applications உருவாக்கலாம்.</td></tr>
+        <tr><td>Data Science</td><td>Data-வை analyse செய்யலாம்.</td></tr>
+        <tr><td>Machine Learning</td><td>Machine-க்கு data மூலம் கற்றுக்கொடுக்கலாம்.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="program">
+    <div class="wrap">
+      <h2>Simple Python Program</h2>
+<pre><code>print(<span class="s">"Hello World"</span>)</code></pre>
+      <h3 style="margin:1.5rem 0 .75rem">Output</h3>
+<pre><code>Hello World</code></pre>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Important Features of Python</h2>
+      <ul class="features">
+        <li><h3>Easy to Learn</h3></li>
+        <li><h3>Simple Syntax</h3></li>
+        <li><h3>Open Source</h3></li>
+        <li><h3>High-Level Language</h3></li>
+        <li><h3>Interpreted Language</h3></li>
+        <li><h3>Cross-Platform</h3></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Download Python from python.org and run your first program today.</div></footer>
+
+</body>
+</html>
